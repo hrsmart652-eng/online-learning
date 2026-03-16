@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.clip-ellipse {
+  clip-path: ellipse(150% 100% at 50% 0%);
+}
+
+@media (min-width: 768px) {
+  .clip-ellipse {
+    clip-path: ellipse(120% 100% at 50% 0%);
+  }
+}
